@@ -14,7 +14,7 @@
     "runtime": "org.gnome.Platform/x86_64/50",
     "sha256": "a6c6257f4334ae65425371427f71141d46d4e13a2315e1337d0671fb67aaca61",
     "size": 4809632,
-    "tested_runtime_commit": "0bd5091046708e64bc882e8349877cfbae713f6a1e2d0487a5f10af820a2d792"
+    "tested_runtime_commit": "ac43a2a40ddb855048f7d8e42c1cfd6ae2d0ad7d88b09939f5dc371a3735f464"
   },
   "ge_revision": "8c8003f7f5473d883fbe1bc7ac070c79955754e8",
   "managed_targets": {
