@@ -33,8 +33,12 @@ inputs. Gaming Mode did not launch the game.
 ## Local deviations from the release
 
 The checkout was `v0.3.0-preview.2` (`b83271b`) with one local commit that
-changes two trusted values. It was not pushed, and is listed here so the
-results are not mistaken for release behavior:
+changes two trusted values. It is listed here so the results are not mistaken
+for release behavior. For reproducibility only, the commit (`48c4731`) is on
+the contributor's fork as branch
+[`experimental/unqualified-runtime-pin-2026-11-28`](https://github.com/vicontiveros00/forza-motorsport-linux/tree/experimental/unqualified-runtime-pin-2026-11-28).
+**That branch is not reviewed, not a release, and not a pull-request source.**
+Its runtime pin will stop matching after the next Flathub runtime update.
 
 | File | Change |
 | --- | --- |
